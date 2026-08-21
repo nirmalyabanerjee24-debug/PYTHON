@@ -1,7 +1,13 @@
 nums =[1,4,9,16,25,36,49,64,81,100]
 
-idx = 0
-while idx <len(nums):
-    print(nums[idx])
-    idx += 1
+x=49
+
+i = 0
+while i< len(nums):
+    if (nums[i] == x):
+        print("found at", i)
+    else:
+        print("finding...")    
+
+    i += 1
 
